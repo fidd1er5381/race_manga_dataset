@@ -1,0 +1,6 @@
+{
+  "stage": "0_fact_extraction",
+  "transcript_id": "high5574.txt",
+  "fact_list": "FACT EXTRACTION\n\nCategory: Computer Security Risks\n- Computer users are being warned by industry experts about secret codes that could record their conversations.\n- E-mails, screen savers, and electronic greeting cards can carry a secret code capable of turning on the computer's microphone, making a recording, and forwarding it without the user's knowledge.\n- Any attachments sent to a computer, such as a game of Space Invaders or a moving picture, can potentially be used to spy.\n- Bugging by computer is not common but can and has been done.\n\nCategory: Expert Opinions\n- Experts advise people to think twice about opening attachments.\n- Bill Lyons, head of the Internet Security Company Finjan, stated that people in the army have tested this technology.\n- Bill Lyons mentioned that if the general public is aware of this technology, then computer hackers are also aware of it.\n- Bill Lyons noted that there are tools on the Internet that can be found using a simple search method, which enable people to attach dangerous code to simple attachments.",
+  "timestamp": "2025-10-14 08:19:22"
+}

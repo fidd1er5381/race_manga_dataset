@@ -1,0 +1,6 @@
+{
+  "stage": "0_fact_extraction",
+  "transcript_id": "high9516.txt",
+  "fact_list": "FACT EXTRACTION\n\nCategory: Japan\n- Most streets in Japan do not have names.\n- People in Japan use landmarks in their directions instead of street names.\n- Example direction in Japan: \"Go straight down to the corner. Turn left at the big hotel and go past a fruit market. The post office is across from the bus stop.\"\n\nCategory: American Midwest\n- In the countryside of the American Midwest, there are not usually many landmarks.\n- The land in the American Midwest is very flat.\n- In many places in the American Midwest, there are no towns or buildings within miles.\n- People in the American Midwest give directions using directions and distances.\n- Example direction in Kansas or Iowa: \"Go north two miles. Turn east, and then go another mile.\"\n\nCategory: Los Angeles, California\n- People in Los Angeles measure distance in time, not miles.\n- Example question and answer in Los Angeles: \"How far away is the post office?\" \"It's about five minutes from here.\"\n\nCategory: Yucatan, Mexico\n- People in Yucatan believe that saying \"I don't know\" is impolite.\n- People in Yucatan usually give an answer, often a wrong one, when they don't know the answer.\n- A tourist can get very lost in Yucatan due to incorrect directions.",
+  "timestamp": "2025-10-14 07:55:19"
+}
